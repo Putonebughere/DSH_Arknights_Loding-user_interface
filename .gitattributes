@@ -1,0 +1,6 @@
+# 素材直接进 Git，不用 Git LFS。
+#
+# 仓库约 44 MB，单文件最大 26.7 MB（main-bgm.mp3），远低于 GitHub 100 MB 限制。
+# 走 `dsh plugin add github:...` 安装的用户若本机没装 git-lfs，
+# LFS 指针文件会让 BGM/视频变成空文件 —— 所以这里刻意不 track。
+* text=auto

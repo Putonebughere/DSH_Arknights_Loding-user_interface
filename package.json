@@ -1,0 +1,60 @@
+{
+  "name": "dsh-PRTS",
+  "version": "1.15.0",
+  "description": "dsh-PRTS：DeepSeek Harness 的 PRTS 定制启动界面、标题栏与 BGM 插件。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek-harness-desktop",
+    "startup",
+    "splash",
+    "boot-animation",
+    "prts"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "docs",
+    "test",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "INSTALL.md",
+    "LICENSE",
+    "dsh-startup.json"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/6shenhonghong9/dsh-PRTS.git"
+  },
+  "bugs": {
+    "url": "https://github.com/6shenhonghong9/dsh-PRTS/issues"
+  },
+  "homepage": "https://github.com/6shenhonghong9/dsh-PRTS#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web"
+    }
+  },
+  "author": "沈宏宏",
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  }
+}

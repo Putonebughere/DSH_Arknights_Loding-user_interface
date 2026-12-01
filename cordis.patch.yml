@@ -1,0 +1,23 @@
+# dsh-PRTS — DSH bundle patch（插件挂载声明）
+#
+# 这是给 bunder 用的「挂载声明」，不是用户 profile 的配置覆盖层：
+# 除了下面这一条必要的品牌槽位让位，不改任何官方插件的现有配置。
+#
+# 安装：
+#   dsh plugin --profile <profile> add github:<user>/dsh-PRTS
+# 或 DSH「插件」→「添加插件」填本仓库地址 / 本地目录。
+#
+# ⚠️ 与上游 dsh-startup-screen 互斥：两者使用同一套路由（/dsh-startup/*）、
+#    同一个首页挂载点（#dsh-startup-root）、同一份配置文件（~/.dsh/dsh-startup.json）。
+#    目标 profile 若已装 dsh-startup-screen，请先把它关掉：
+#      - id: dsh-startup-screen
+#        disabled: true
+
+# 本插件接管侧栏品牌槽位（sidebar.brand.mark / brand.name）；
+# 官方品牌插件仍在同一个槽位注册会报 single slot 冲突，所以让它退出。
+- id: ui-brand-official
+  disabled: true
+
+- insert:
+    - id: dsh-PRTS
+      name: dsh-PRTS
