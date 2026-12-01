@@ -1,3 +1,6 @@
+目前问题很大，请先不要使用
+The current situation is quite serious. Please refrain from using it for now.
+
 # dsh-PRTS
 
 A PRTS-themed boot screen and skin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness):
