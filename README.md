@@ -33,30 +33,11 @@ DeepSeek Harness 的 PRTS 定制启动界面：黑幕 → 暖白「技术档案�
 
 ## 安装
 
-### 方式 A：命令行（推荐）
+### 方式 ：命令行
 
 ```bash
-dsh plugin --profile desktop add github:<你的用户名>/dsh-PRTS
+dsh plugin --profile desktop add github:https://github.com/Putonebughere/DSH_Arknights_Loding-user_interface.git
 ```
-
-### 方式 B：DSH 界面
-
-「插件」→「添加插件」，填本仓库地址或解压后的本地目录，装完重启 DSH。
-
-### 方式 C：手动复制（离线）
-
-把 `lib/`、`package.json` 复制到
-`C:\Users\<用户名>\.dsh\profiles\desktop\node_modules\dsh-PRTS\`，然后在 profile 的
-`cordis.patch.yml` 末尾追加：
-
-```yaml
-- insert:
-    - id: dsh-PRTS
-      name: dsh-PRTS
-```
-
-`dsh-startup.json` 不用手动放：插件首次加载会自动铺到
-`C:\Users\<用户名>\.dsh\dsh-startup.json`（已存在则不覆盖）。
 
 ### ⚠️ 与 dsh-startup-screen 互斥
 
