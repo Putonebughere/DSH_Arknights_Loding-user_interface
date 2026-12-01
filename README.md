@@ -35,8 +35,7 @@ DeepSeek Harness 的 PRTS 定制启动界面：黑幕 → 暖白「技术档案�
 
 ### 方式 ：命令行
 
-```bash
-终端管理员输入
+```终端管理员输入
 dsh plugin --profile desktop add github:Putonebughere/DSH_Arknights_Loding-user_interface
 ```
 
