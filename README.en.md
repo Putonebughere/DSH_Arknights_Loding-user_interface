@@ -39,7 +39,8 @@ Install it, restart DSH, done. It only changes the look and the boot animation â
 ### A. Command line
 
 ```bash
-dsh plugin --profile desktop add github:https://github.com/Putonebughere/DSH_Arknights_Loding-user_interface.git
+powershell
+dsh plugin --profile desktop add github:Putonebughere/DSH_Arknights_Loding-user_interface
 ```
 
 ### B. From the DSH UI
