@@ -1,3 +1,6 @@
+The current situation is quite serious. Please refrain from using it for now.
+目前问题很大，请先不要使用
+
 # dsh-PRTS
 
 DeepSeek Harness 的 PRTS 定制启动界面：黑幕 → 暖白「技术档案」授权闸门 → PRTS 菱形揭幕 →
